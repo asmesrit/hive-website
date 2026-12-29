@@ -265,7 +265,7 @@ h1,h2,h3,h4{color:var(--ink);line-height:1.2;font-weight:700}
 .rv.in{opacity:1;transform:none}
 .d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
 .progress{position:fixed;left:0;top:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--g));z-index:100;width:0}
-.totop{position:fixed;right:22px;bottom:22px;width:48px;height:48px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;box-shadow:var(--sh2);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+.totop{position:fixed;right:22px;bottom:92px;width:48px;height:48px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;box-shadow:var(--sh2);opacity:0;pointer-events:none;transition:.3s;z-index:60}
 .totop.on{opacity:1;pointer-events:auto}
 
 /* ---------- responsive ---------- */
